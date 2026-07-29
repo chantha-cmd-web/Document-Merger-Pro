@@ -1,0 +1,6 @@
+{
+  "name": "VBA Excel Merge Master",
+  "description": "Universal Document Merger. Instantly upload, sort, and merge multiple PDFs, Word documents, Excel workbooks, slide decks, and images into unified outputs, with additional high-speed VBA Excel macro builders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
